@@ -1,0 +1,15 @@
+{
+  "note": "Them lat ngang va bien doi do sang don gian de kiem tra tac dong rieng cua augmentation co ban.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

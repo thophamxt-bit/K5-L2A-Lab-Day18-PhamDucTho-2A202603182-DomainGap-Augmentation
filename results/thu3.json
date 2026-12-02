@@ -1,0 +1,82 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Them lat ngang va bien doi do sang don gian de kiem tra tac dong rieng cua augmentation co ban.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 73,
+  "labels": "043d475c8e83",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 9,
+        "fp": 8,
+        "ap50": 35.7,
+        "recall": 37.5,
+        "precision": 52.9
+      },
+      "car": {
+        "support": 106,
+        "tp": 64,
+        "fp": 24,
+        "ap50": 68.9,
+        "recall": 60.4,
+        "precision": 72.7
+      },
+      "all": {
+        "support": 130,
+        "tp": 73,
+        "fp": 32,
+        "ap50": 52.3,
+        "recall": 56.2,
+        "precision": 69.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

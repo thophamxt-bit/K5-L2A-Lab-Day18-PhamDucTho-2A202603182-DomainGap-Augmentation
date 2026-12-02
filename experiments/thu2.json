@@ -1,0 +1,12 @@
+{
+  "note": "Giam so anh mo phong xuong 100 de kiem tra co giam nhieu domain gap so voi 200 anh khong.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

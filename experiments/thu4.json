@@ -1,0 +1,18 @@
+{
+  "note": "Dung offline paste_person, paste_car va style fda tren anh synth de tang mau person va giam domain gap mau sac.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "paste_car": 1,
+    "paste_person": 2,
+    "style": "fda"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
